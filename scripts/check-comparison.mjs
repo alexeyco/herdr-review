@@ -43,8 +43,7 @@
 // environment failure. `--fix` together with `--report-issue` is a
 // usage error (exit 2), as is any unknown argument.
 //
-// Environment seams (defaults and the env contract pinned in
-// openspec/changes/add-positioning-comparison-freshness/design.md):
+// Environment seams (the defaults, and which variables each mode requires):
 //   EXPECT_REPOS          comma-separated owner/repo@tag list
 //                         (required in check and fix modes)
 //   COMPARISON_GITHUB_API GitHub API base (default https://api.github.com)
