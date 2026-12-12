@@ -53,6 +53,7 @@ jobs:
       - run: cargo fmt --check
       - run: cargo clippy --all-targets --locked -- -D warnings
       - run: npx --yes prettier@3.9.6 --check "**/*.md"
+      - run: node scripts/spec-check.mjs
 
   test:
     runs-on: ${{ matrix.os }}
